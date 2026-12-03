@@ -1,0 +1,16 @@
+[property]
+enable=1
+config-width=1280
+config-height=720
+osd-mode=2
+display-font-size=14
+
+[line-crossing-stream-0]
+enable=1
+# Direction vector (x1;y1;x2;y2) followed by crossing line endpoints (x1;y1;x2;y2)
+# Horizontal line across the middle-lower half of a 1280x720 frame
+line-crossing-inbound=640;520;640;400;100;460;1180;460
+line-crossing-outbound=640;400;640;520;100;460;1180;460
+class-id=0;1
+extended=0
+mode=loose

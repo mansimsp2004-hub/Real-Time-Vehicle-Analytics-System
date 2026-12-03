@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / React
+node_modules/
+frontend/dist/
+
+# Env & local files
+.env
+*.mp4
+*.mkv
+*.engine
+*.log

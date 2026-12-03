@@ -1,0 +1,28 @@
+# MediaMTX configuration for RTSP ingestion and HLS playback
+
+logLevel: info
+logDestinations: [stdout]
+
+rtsp: yes
+rtspAddress: :8554
+
+hls: yes
+hlsAddress: :8888
+hlsAllowOrigins: ['*']
+hlsVariant: lowLatency
+hlsSegmentCount: 7
+hlsSegmentDuration: 1s
+
+webrtc: yes
+webrtcAddress: :8889
+
+paths:
+  # Raw camera / FFmpeg looped video stream
+  traffic:
+    source: publisher
+
+  # Annotated stream pulled from DeepStream's RTSP output
+  annotated:
+    source: rtsp://deepstream:8554/annotated
+    rtspTransport: tcp
+    sourceOnDemand: no
